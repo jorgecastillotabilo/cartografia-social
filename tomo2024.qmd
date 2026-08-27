@@ -1,0 +1,25 @@
+---
+title: "Tomo 1 (2024): Habitabilidad y Territorio Hoy"
+subtitle: "Colección Anual de Cartografía Social"
+---
+## Descarga del Libro Completo
+Dado el compromiso institucional con la libre circulación del conocimiento, puedes descargar la versión completa en formato PDF de manera gratuita directamente desde el repositorio oficial de la universidad:
+
+::: {.text-center .my-4}
+[📥 Descargar Libro Completo (PDF Gratis en Ediciones UAH)](https://ediciones.uahurtado.cl/producto/cartografia-social-de-chile-2024/){.btn .btn-primary .btn-lg role="button"}
+:::
+
+---
+
+## Capítulos y Ejes de Investigación
+A continuación, se presentan los núcleos temáticos del primer volumen. *(Mañana puedes copiar y pegar aquí introducciones o párrafos descriptivos de tu PDF de los capítulos que elijas)*:
+
+### Eje 1: Emergencia Habitacional y Campamentos
+Análisis de los riesgos estructurales, el hacinamiento y las dinámicas de exclusión urbana en los campamentos de la zona central y periférica.
+* **Material asociado:** [Ver Guía de Trabajo Escolar](#)
+
+### Eje 2: Comunidades Migrantes y Vulnerabilidad
+Diagnóstico sobre las barreras de acceso a servicios básicos y la inserción social de la población migrante en los territorios estudiados.
+
+### Eje 3: Escasez Hídrica en Territorios Históricos
+Sistematización de la realidad del acceso al agua en comunidades del sur de Chile y su impacto en la convivencia comunitaria.

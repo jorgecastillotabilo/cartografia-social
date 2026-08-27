@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Cartografía Social de Chile"
+  description: "Plataforma de Activación Pedagógica e Incidencia"
+  
+  navbar:
+    background: "#122a4a" # Azul marino institucional jesuita/UAH
+    search: true
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Tomo 1 (2024)"
+        href: tomo2024.qmd
+      - text: "Recursos para el Aula"
+        href: recursos.qmd
+
+# Reemplaza la sección 'page-footer' en tu archivo _quarto.yml por esta:
+  page-footer:
+    left: "© 2026 Cartografía Social de Chile"
+    center: |
+      **Una iniciativa colaborativa de:** Centro Vives UAH | Hogar de Cristo | Techo | SJM | Fondo Esperanza | Súmate | Lican | Infocap | AUSJAL
+    right: "Acceso Abierto"
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: true
+    toc-title: "Contenidos del Tomo"
+

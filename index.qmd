@@ -1,0 +1,51 @@
+---
+title: "Cartografía Social de Chile"
+subtitle: "Evidencia territorial para la incidencia y la política pública"
+page-layout: full
+---
+
+::: {.column-screen .bg-light .text-center .py-5 style="background-color: #f8f9fa;"}
+# Repositorio Digital y Pedagógico
+
+Un esfuerzo anual de las **Obras Sociales de la Compañía de Jesús** y el **Centro Vives de la Universidad Alberto Hurtado** para mapear las brechas de desigualdad y construir puentes hacia la cohesión social.
+:::
+
+## Sobre el Proyecto
+
+Esta plataforma complementa la edición impresa y digital del libro, ofreciendo a docentes, investigadores y organizaciones sociales herramientas interactivas y material didáctico basado en los hallazgos territoriales.
+
+### ¿Cómo navegar este sitio?
+
+- 📖 [**Explorar el Tomo 1 (2024)**](tomo2024.qmd): Lee los capítulos en línea, revisa datos destacados y accede a los enlaces de descarga directa.
+- 🎒 [**Recursos Didácticos**](recursos.qmd): Descarga fichas pedagógicas gratuitas de Formación Ciudadana para Educación Media y metodologías para Educación Superior.
+
+## Una Red Articulada en el Territorio
+
+Los datos y análisis de esta Cartografía nacen de la experiencia combinada de organizaciones especialistas en la vulnerabilidad social:
+
+:::::: grid
+::: g-col-4
+### 🏠 Hábitat y Vivienda
+
+- **Techo**
+- **Hogar de Cristo**
+- *Enfoque pedagógico:* Campamentos y precariedad urbana.
+:::
+
+::: g-col-4
+### 💼 Trabajo y Educación
+
+- **Infocap**
+- **Fondo Esperanza**
+- **Fundación Súmate**
+- *Enfoque pedagógico:* Informalidad laboral y exclusión escolar.
+:::
+
+::: g-col-4
+### 🌍 Inclusión y Territorio
+
+- **Servicio Jesuita a Migrantes**
+- **Fundación Lican**
+- *Enfoque pedagógico:* Migración y cosmovisión mapuche.
+:::
+::::::
